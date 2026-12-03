@@ -1,0 +1,12 @@
+# build output
+/1
+/2
+*.dSYM/
+*.o
+
+# puzzle inputs
+input*.txt
+
+# editor
+.vscode/
+.DS_Store
